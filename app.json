@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "Hogaria",
+    "slug": "hogaria",
+    "version": "1.0.0",
+    "scheme": "hogaria",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#6C5CE7"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "name": "Hogaria — Servicios confiables para tu hogar",
+      "shortName": "Hogaria",
+      "themeColor": "#6C5CE7",
+      "backgroundColor": "#F8FAFC"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-status-bar",
+      "expo-sharing"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
